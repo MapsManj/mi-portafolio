@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Proyectos y soluciones tecnológicas desarrolladas por Melissa Abigail Pavón Silva.">
+  <title>Proyectos | Melissa Pavón</title>
+  <!-- Hojas de estilo: primero global.css y después pages.css -->
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+  <!-- Encabezado compartido en las 5 páginas -->
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Navegación principal">
+      <a href="index.html" class="logo">Melissa<span>Pavón</span></a>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Abrir menú de navegación"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+      >
+        <span class="menu-toggle-bar"></span>
+        <span class="menu-toggle-bar"></span>
+        <span class="menu-toggle-bar"></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html" class="nav-link">Inicio</a></li>
+        <li><a href="about.html" class="nav-link">Sobre mí</a></li>
+        <li><a href="skills.html" class="nav-link">Habilidades</a></li>
+        <li><a href="projects.html" class="nav-link">Proyectos</a></li>
+        <li><a href="contact.html" class="nav-link">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Contenido principal exclusivo de Proyectos -->
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Proyectos y Soluciones</span>
+          <h1 class="section-title">Iniciativas y proyectos ejecutados</h1>
+          <p class="section-subtitle">
+            Principales proyectos técnicos y soluciones empresariales implementadas según mi
+            experiencia profesional.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Proyecto 1: Global Hitss -->
+          <article class="project-card">
+            <img
+              src="assets/img/project-1.svg"
+              alt="Representación visual de facturación móvil y análisis de reportes"
+              class="project-img"
+            >
+            <div class="project-body">
+              <h2 class="project-title">Facturación Móvil y Reportes (Global Hitss)</h2>
+              <p class="project-description">
+                Gestión operativa, análisis y solución de reportes de informes para facturación
+                móvil (clientes Commit, BSCS y DTH), operando plataformas Sair, Solnet y CBS junto
+                con manuales de usuario.
+              </p>
+              <div class="project-tags">
+                <span class="badge">PL/SQL</span>
+                <span class="badge">Shell Linux</span>
+                <span class="badge">DataStage</span>
+                <span class="badge">MobaXterm</span>
+              </div>
+              <div class="project-links">
+                <a href="about.html" class="btn btn-primary btn-sm">Ver experiencia</a>
+                <a href="contact.html" class="btn btn-outline btn-sm">Consultar</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyecto 2: ClCircular LATAM -->
+          <article class="project-card">
+            <img
+              src="assets/img/project-3.svg"
+              alt="Representación visual de análisis de datos y monitoreo de exportaciones"
+              class="project-img"
+            >
+            <div class="project-body">
+              <h2 class="project-title">Monitoreo CL y Reportes de Exportación (ClCircular)</h2>
+              <p class="project-description">
+                Elaboración de reportes Script (Puerto y Tránsito) para exportaciones nacionales e
+                internacionales de perecibles, gráficas de análisis, macros y monitoreo remoto de
+                dispositivos CL con alarmas sensoriales.
+              </p>
+              <div class="project-tags">
+                <span class="badge">Data Script</span>
+                <span class="badge">Excel / Macros</span>
+                <span class="badge">Dispositivos CL</span>
+                <span class="badge">Helpdesk</span>
+              </div>
+              <div class="project-links">
+                <a href="about.html" class="btn btn-primary btn-sm">Ver experiencia</a>
+                <a href="contact.html" class="btn btn-outline btn-sm">Consultar</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyecto 3: Mabe & Escopusa -->
+          <article class="project-card">
+            <img
+              src="assets/img/project-2.svg"
+              alt="Representación visual de desarrollo de software empresarial y printers"
+              class="project-img"
+            >
+            <div class="project-body">
+              <h2 class="project-title">Sistemas Web y Outsourcing Printers (Mabe / Escopusa)</h2>
+              <p class="project-description">
+                Desarrollo de proyectos outsourcing printers en .NET Core MVC y módulos de software
+                empresarial con mantenimiento de bases de datos SQL, procedimientos almacenados,
+                servidores y pruebas con Postman.
+              </p>
+              <div class="project-tags">
+                <span class="badge">C# / .NET Core MVC</span>
+                <span class="badge">JavaScript</span>
+                <span class="badge">SQL</span>
+                <span class="badge">PHP / Python / Java</span>
+              </div>
+              <div class="project-links">
+                <a href="about.html" class="btn btn-primary btn-sm">Ver experiencia</a>
+                <a href="contact.html" class="btn btn-outline btn-sm">Consultar</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de página compartido en las 5 páginas -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p class="footer-copy">
+        &copy; <span id="current-year"></span> Melissa Abigail Pavón Silva. Todos los derechos reservados.
+      </p>
+      <div class="footer-links">
+        <a
+          href="https://www.linkedin.com/in/melissa-pav%C3%B3n-silva-209658201?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="footer-link"
+        >LinkedIn</a>
+        <a href="assets/docs/HV_MelissaPavon.pdf" download class="footer-link">Descargar CV</a>
+        <a href="mailto:maps1697@hotmail.com" class="footer-link">Correo</a>
+        <a href="contact.html" class="footer-link">Contacto</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script global cargado en todas las páginas -->
+  <script src="js/main.js"></script>
+</body>
+</html>

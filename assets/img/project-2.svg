@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" role="img" aria-label="Vista previa Sitio Web para Cafetería">
+  <rect width="640" height="380" fill="#fef3c7"/>
+  <rect x="50" y="38" width="540" height="304" rx="16" fill="#ffffff" stroke="#fde68a" stroke-width="2"/>
+  <rect x="50" y="38" width="540" height="128" rx="16" fill="#78350f"/>
+  <rect x="50" y="142" width="540" height="24" fill="#78350f"/>
+  <rect x="86" y="72" width="220" height="22" rx="6" fill="#fef3c7"/>
+  <rect x="86" y="106" width="310" height="14" rx="4" fill="#fde68a" opacity="0.8"/>
+  <circle cx="496" cy="102" r="34" fill="#f59e0b"/>
+  <rect x="86" y="196" width="144" height="114" rx="10" fill="#fffbeb" stroke="#fcd34d"/>
+  <rect x="248" y="196" width="144" height="114" rx="10" fill="#fffbeb" stroke="#fcd34d"/>
+  <rect x="410" y="196" width="144" height="114" rx="10" fill="#fffbeb" stroke="#fcd34d"/>
+  <rect x="104" y="216" width="108" height="44" rx="6" fill="#f59e0b" opacity="0.35"/>
+  <rect x="266" y="216" width="108" height="44" rx="6" fill="#f59e0b" opacity="0.35"/>
+  <rect x="428" y="216" width="108" height="44" rx="6" fill="#f59e0b" opacity="0.35"/>
+  <rect x="104" y="274" width="84" height="12" rx="4" fill="#92400e"/>
+  <rect x="266" y="274" width="84" height="12" rx="4" fill="#92400e"/>
+  <rect x="428" y="274" width="84" height="12" rx="4" fill="#92400e"/>
+</svg>
